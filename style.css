@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.name__div {
+    display: flex;
+    justify-content: center;
+}
+.main__name {
+    text-align: center;
+    font-size: 36px;
+    color: white;
+    margin-top: 150px;
+    background-color: rgb(31, 0, 116);
+    width: fit-content;
+    border-radius: 5px;
+    padding: 15px;
+}
+.main__h3   {
+    margin-left: 600px;
+    margin-top: 100px;
+    font-size: 24px;
+    color: rgb(0, 65, 169);
+}
+.main__text {
+    width: 1200px;
+    margin-left: 600px;
+    font-size: 18px;
+}
+.energo__name {
+    margin-top: 100px;
+    margin-bottom: 50px;
+    margin-left: 600px;
+    font-size: 30px;
+}
+.main__group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 150px;
+}
+.main__img {
+    margin-top: 100px;
+}
+.h3__div {
+    display: flex;
+    justify-content: center;
+}
+.end__container {
+    margin-bottom: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#h33 {
+    width: 900px;
+    margin-left: 0px;
+}
+#folga {
+    max-width: 700px;
+}
+#okk {
+    margin-left: 0px;
+    background-color: rgb(0, 65, 169);
+    color: white;
+    padding: 25px;
+    border-radius: 7px;
+    margin-top: 100px;
+}
+#lad {
+    margin-left: 0px;
+    background-color: rgb(0, 65, 169);
+    color: white;
+    padding: 25px;
+    border-radius: 7px;
+    margin-top: 0px;
+}
+
+
+
+
+
+.span {
+    font-weight: bold;
+    color: black !important;
+}
